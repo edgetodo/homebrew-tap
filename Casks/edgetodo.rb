@@ -1,8 +1,6 @@
-# Template for Casks/edgetodo.rb in dcvonb/homebrew-tap. scripts/release.sh rewrites `version`, `sha256` and `url`
-# there at each release (and copies this file when the tap has none yet). Issue #23.
 cask "edgetodo" do
-  version "2026.11.1"
-  sha256 "87bf18de1d6dd93769e5a7fc160af582faf89728c789d602372f77497a13b4d9"
+  version "2026.11.2"
+  sha256 "210359cc5fa898ef3bdd87948808b8e6886d377087ffc1114072175761d9bb53"
 
   # The tap's own releases while dcvonb/EdgeTodo is private, that repo's once it is public.
   url "https://github.com/dcvonb/homebrew-tap/releases/download/v#{version}/EdgeTodo-#{version}.dmg"
