@@ -1,7 +1,7 @@
 # Homebrew tap
 
 ```
-brew install --cask dcvonb/tap/edgetodo
+brew install --cask edgetodo/tap/edgetodo
 ```
 
 **EdgeTodo** is a todo panel for macOS that slides in from a screen edge, with two-way GitHub issue sync.
