@@ -1,6 +1,6 @@
 cask "edgetodo" do
-  version "2026.11.2"
-  sha256 "210359cc5fa898ef3bdd87948808b8e6886d377087ffc1114072175761d9bb53"
+  version "2026.11.3"
+  sha256 "4d9196f19840baaca9bf920d9fa2d950da625ea68ff1d3b041a9c89de70a9cb6"
 
   # The tap's own releases while dcvonb/EdgeTodo is private, that repo's once it is public.
   url "https://github.com/edgetodo/homebrew-tap/releases/download/v#{version}/EdgeTodo-#{version}.dmg"
